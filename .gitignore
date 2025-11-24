@@ -1,0 +1,20 @@
+# Não rastrear arquivos de configuração local
+config/config.local.php
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Dependências (se usar Composer no futuro)
+vendor/
+composer.lock
